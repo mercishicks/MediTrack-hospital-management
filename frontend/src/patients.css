@@ -1,0 +1,121 @@
+.patients-page {
+  width: 100%;
+}
+
+.patients-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.patients-header h2 {
+  margin-bottom: 8px;
+}
+
+.patients-header p {
+  color: #82909e;
+}
+
+.add-patient-btn,
+.save-btn {
+  background: #20a995;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.patient-summary {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.patient-summary h3 {
+  color: #82909e;
+  font-size: 15px;
+}
+
+.patient-summary h1 {
+  margin-top: 12px;
+  color: #123b56;
+}
+
+.patient-form-section,
+.patients-table-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.patient-form-section h3,
+.patients-table-section h3 {
+  margin-bottom: 20px;
+}
+
+.patient-form-section form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.patient-form-section input,
+.patient-form-section select,
+.table-heading input {
+  padding: 13px;
+  border: 1px solid #dce2e8;
+  border-radius: 7px;
+  outline: none;
+  width: 100%;
+}
+
+.patient-form-section input:focus,
+.patient-form-section select:focus,
+.table-heading input:focus {
+  border-color: #20a995;
+}
+
+.save-btn {
+  grid-column: span 2;
+}
+
+.table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.table-heading input {
+  max-width: 280px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+  .patients-header,
+  .table-heading {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .patient-form-section form {
+    grid-template-columns: 1fr;
+  }
+
+  .save-btn {
+    grid-column: span 1;
+  }
+
+  .table-heading input {
+    max-width: 100%;
+  }
+}

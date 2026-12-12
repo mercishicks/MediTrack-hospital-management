@@ -1,0 +1,137 @@
+.doctors-page {
+  width: 100%;
+}
+
+.doctors-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.doctors-header p {
+  color: #82909e;
+  margin-top: 8px;
+}
+
+.add-doctor-btn,
+.save-doctor-btn {
+  background: #20a995;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.doctor-summary {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.doctor-summary > div {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+}
+
+.doctor-summary h4 {
+  color: #82909e;
+}
+
+.doctor-summary h1 {
+  color: #123b56;
+  margin-top: 12px;
+}
+
+.doctor-form-section,
+.doctors-table-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.doctor-form-section h3,
+.doctors-table-section h3 {
+  margin-bottom: 20px;
+}
+
+.doctor-form-section form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.doctor-form-section input,
+.doctor-form-section select,
+.doctors-table-heading input {
+  padding: 13px;
+  border: 1px solid #dce2e8;
+  border-radius: 7px;
+  width: 100%;
+}
+
+.save-doctor-btn {
+  grid-column: span 2;
+}
+
+.doctors-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.doctors-table-heading input {
+  max-width: 280px;
+}
+
+.doctors-table-wrapper {
+  overflow-x: auto;
+}
+
+.doctor-available,
+.doctor-unavailable {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.doctor-available {
+  background: #d9f7ed;
+  color: #13845f;
+}
+
+.doctor-unavailable {
+  background: #ffe2e2;
+  color: #c0392b;
+}
+
+@media (max-width: 600px) {
+  .doctors-header,
+  .doctors-table-heading {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .doctor-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-form-section form {
+    grid-template-columns: 1fr;
+  }
+
+  .save-doctor-btn {
+    grid-column: span 1;
+  }
+
+  .doctors-table-heading input {
+    max-width: 100%;
+  }
+}
